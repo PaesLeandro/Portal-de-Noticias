@@ -7,6 +7,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portal de notícias</title>
+
+    <script>
+      // Detectar ambiente e definir base corretamente
+      const path = window.location.pathname;
+      const isGitHub = window.location.hostname.includes("github.io");
+
+      if (isGitHub) {
+        // No GitHub Pages, adiciona a base com o nome do repositório
+        const base = document.createElement("base");
+        base.href = "/Portal-de-Noticias/";
+        document.head.appendChild(base);
+      } else {
+        // No localhost, usa a raiz
+        const base = document.createElement("base");
+        base.href = "/";
+        document.head.appendChild(base);
+      }
+    </script>
+
     <link rel="stylesheet" href="styles/index.css" />
 
     <link
