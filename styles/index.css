@@ -1,5 +1,5 @@
-@import url(/Portal-de-Noticias/styles/global.css);
-@import url(/Portal-de-Noticias/styles/utility.css);
-@import url(/Portal-de-Noticias/styles/header.css);
-@import url(/Portal-de-Noticias/styles/section.css);
-@import url(/Portal-de-Noticias/styles/responsive.css);
+@import url(global.css);
+@import url(utility.css);
+@import url(header.css);
+@import url(section.css);
+@import url(responsive.css);
