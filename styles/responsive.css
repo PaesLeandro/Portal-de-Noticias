@@ -1,0 +1,579 @@
+/* ===========================
+   RESPONSIVIDADE - MOBILE FIRST
+   =========================== */
+
+/* ===========================
+   MOBILE (até 480px)
+   =========================== */
+@media (max-width: 480px) {
+    .container {
+        padding-inline: 12px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "featured"
+            "weekly"
+            "ai"
+            "aside";
+        row-gap: 40px;
+        column-gap: 16px;
+        margin-block: 20px;
+    }
+
+    /* HEADER */
+    #primary {
+        padding-block: 12px;
+
+        div {
+            gap: 4px;
+        }
+
+        strong {
+            font-size: 12px;
+        }
+
+        img {
+            width: 20px;
+            height: 20px;
+        }
+    }
+
+    #secundary {
+        padding-block: 10px;
+        gap: 8px;
+        overflow-x: auto;
+        white-space: nowrap;
+
+        a {
+            font-size: 11px;
+            padding: 0 4px;
+        }
+    }
+
+    /* FEATURED SECTION */
+    #featured {
+        grid-auto-flow: row;
+        gap: 12px;
+
+        >figure {
+            min-height: 200px;
+        }
+
+        >div {
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        figcaption {
+            padding: 12px;
+
+            &:has(.text-lg) {
+                padding: 8px;
+            }
+        }
+
+        h2 {
+            font-size: 14px;
+            line-height: 120%;
+        }
+
+        .text-2xl {
+            font-size: 14px;
+        }
+
+        .text-lg {
+            font-size: 12px;
+        }
+    }
+
+    /* WEEKLY SECTION */
+    #weekly>div {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    #weekly {
+        img {
+            height: 120px;
+        }
+
+        p {
+            font-size: 12px;
+        }
+
+        section header {
+            padding: 12px 0;
+        }
+    }
+
+    /* AI SECTION */
+    #ai {
+        article {
+            grid-template-columns: 1fr;
+            gap: 8px;
+
+            >div {
+                grid-column: 1 / 2 !important;
+                grid-row: auto !important;
+            }
+
+            img {
+                width: 100%;
+                max-width: 200px;
+                margin-bottom: 8px;
+            }
+
+            h3 {
+                font-size: 14px;
+            }
+
+            p {
+                font-size: 12px;
+            }
+        }
+    }
+
+    /* ASIDE */
+    aside {
+        align-items: stretch;
+        width: 100%;
+    }
+
+    #ads {
+        width: 100%;
+    }
+
+    #more {
+        width: 100%;
+        margin-top: 20px;
+
+        article {
+            grid-template-columns: 60px 1fr;
+            gap: 12px;
+
+            img {
+                width: 60px;
+                height: 60px;
+            }
+
+            h3 {
+                font-size: 13px;
+                margin-top: 4px;
+            }
+        }
+    }
+
+    /* UTILITY CLASSES */
+    .text-2xl {
+        font-size: 14px;
+    }
+
+    .text-xl {
+        font-size: 13px;
+    }
+
+    .text-lg {
+        font-size: 12px;
+    }
+
+    .gap-16 {
+        gap: 8px;
+    }
+
+    .gap-32 {
+        gap: 16px;
+    }
+}
+
+/* ===========================
+   TABLET PEQUENO (481px - 768px)
+   =========================== */
+@media (min-width: 481px) and (max-width: 768px) {
+    .container {
+        padding-inline: 16px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "featured"
+            "weekly"
+            "ai"
+            "aside";
+        row-gap: 60px;
+        column-gap: 24px;
+        margin-block: 30px;
+    }
+
+    /* HEADER */
+    #primary {
+        padding-block: 16px;
+
+        div {
+            gap: 6px;
+        }
+    }
+
+    #secundary {
+        padding-block: 12px;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        a {
+            font-size: 12px;
+        }
+    }
+
+    /* FEATURED SECTION */
+    #featured {
+        grid-auto-flow: row;
+        gap: 16px;
+
+        >figure {
+            min-height: 250px;
+        }
+
+        >div {
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .card {
+            &:first-child {
+                grid-column: 1 / -1;
+            }
+        }
+
+        figcaption {
+            padding: 16px;
+
+            &:has(.text-lg) {
+                padding: 12px;
+            }
+        }
+
+        h2 {
+            font-size: 16px;
+        }
+
+        .text-2xl {
+            font-size: 16px;
+        }
+
+        .text-lg {
+            font-size: 14px;
+        }
+    }
+
+    /* WEEKLY SECTION */
+    #weekly>div {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+    }
+
+    #weekly {
+        img {
+            height: 140px;
+        }
+
+        p {
+            font-size: 13px;
+        }
+    }
+
+    /* AI SECTION */
+    #ai {
+        article {
+            grid-template-columns: 1fr;
+            gap: 12px;
+
+            >div {
+                grid-column: 1 / 2 !important;
+                grid-row: auto !important;
+            }
+
+            img {
+                width: 100%;
+                max-width: 240px;
+            }
+
+            h3 {
+                font-size: 16px;
+                margin-block: 8px 4px;
+            }
+
+            p {
+                font-size: 13px;
+            }
+        }
+    }
+
+    /* ASIDE */
+    aside {
+        align-items: stretch;
+        width: 100%;
+    }
+
+    #ads {
+        width: 100%;
+    }
+
+    #more {
+        width: 100%;
+        margin-top: 30px;
+
+        article {
+            grid-template-columns: 80px 1fr;
+            gap: 16px;
+
+            img {
+                width: 80px;
+                height: 80px;
+            }
+
+            h3 {
+                font-size: 14px;
+            }
+        }
+    }
+
+    /* UTILITY CLASSES */
+    .text-2xl {
+        font-size: 16px;
+    }
+
+    .text-xl {
+        font-size: 14px;
+    }
+
+    .text-lg {
+        font-size: 13px;
+    }
+
+    .gap-16 {
+        gap: 12px;
+    }
+
+    .gap-32 {
+        gap: 24px;
+    }
+}
+
+/* ===========================
+   TABLET GRANDE (769px - 1024px)
+   =========================== */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        padding-inline: 24px;
+    }
+
+    main {
+        grid-template-columns: 1.5fr 1fr;
+        grid-template-areas:
+            "featured featured"
+            "weekly weekly"
+            "ai aside";
+        row-gap: 60px;
+        column-gap: 32px;
+        margin-block: 40px;
+    }
+
+    /* FEATURED SECTION */
+    #featured {
+        grid-auto-flow: row;
+
+        >figure {
+            min-height: 300px;
+        }
+
+        >div {
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        figcaption {
+            padding: 20px;
+
+            &:has(.text-lg) {
+                padding: 12px;
+            }
+        }
+
+        h2 {
+            font-size: 18px;
+        }
+
+        .text-lg {
+            font-size: 14px;
+        }
+    }
+
+    /* WEEKLY SECTION */
+    #weekly>div {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+    }
+
+    #weekly {
+        img {
+            height: 150px;
+        }
+    }
+
+    /* AI SECTION */
+    #ai {
+        article {
+            grid-template-columns: 1fr auto;
+
+            img {
+                width: 160px;
+            }
+
+            h3 {
+                font-size: 16px;
+            }
+        }
+    }
+
+    /* ASIDE */
+    #more {
+        article {
+            grid-template-columns: 70px 1fr;
+            gap: 12px;
+
+            img {
+                width: 70px;
+                height: 70px;
+            }
+
+            h3 {
+                font-size: 13px;
+            }
+        }
+    }
+
+    /* UTILITY CLASSES */
+    .text-2xl {
+        font-size: 18px;
+    }
+
+    .text-xl {
+        font-size: 15px;
+    }
+
+    .text-lg {
+        font-size: 14px;
+    }
+}
+
+/* ===========================
+   DESKTOP (1025px+)
+   =========================== */
+@media (min-width: 1025px) {
+
+    /* Mantém o layout original */
+    main {
+        grid-template-columns: 2fr 1.4fr;
+        grid-template-areas:
+            "featured featured"
+            "weekly weekly"
+            "ai aside";
+    }
+
+    #weekly>div {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #featured>div {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ===========================
+   OTIMIZAÇÕES GERAIS
+   =========================== */
+@media (max-width: 1024px) {
+    img {
+        display: block;
+    }
+
+    /* Garante que imagens não ultrapassem o container */
+    #featured img,
+    #weekly img,
+    #ai img,
+    #more img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Ajusta section header para telas menores */
+    section header {
+        padding: 12px 0;
+        border-top: none;
+        flex-wrap: wrap;
+
+        h3 {
+            font-size: 16px;
+        }
+
+        a {
+            width: 100%;
+            justify-self: start;
+            margin-top: 8px;
+            font-size: 12px;
+        }
+    }
+
+    /* Tags de conteúdo menores em mobile */
+    .content-tag {
+        padding: 3px 6px;
+        font-size: 8px;
+        letter-spacing: 0.2em;
+    }
+}
+
+/* ===========================
+   ORIENTAÇÃO LANDSCAPE
+   =========================== */
+@media (max-height: 500px) and (orientation: landscape) {
+    main {
+        margin-block: 20px;
+    }
+
+    #featured>figure {
+        min-height: 200px;
+    }
+
+    #weekly img {
+        height: 100px;
+    }
+
+    section header {
+        padding-block: 8px;
+    }
+}
+
+/* ===========================
+   IMPRESSÃO
+   =========================== */
+@media print {
+    header {
+        display: none;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        display: none;
+    }
+
+    .container {
+        max-width: 100%;
+        padding-inline: 0;
+    }
+}
